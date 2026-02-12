@@ -1,7 +1,6 @@
 import React from 'react';
 import { Button } from './ui/button';
 import { CheckCircle } from 'lucide-react';
-import movingTruckImg from "figma:asset/efee43fbd84da55ee6026dedf49ebc3f339ea5e4.png";
 
 export function About() {
   const benefits = [
@@ -22,7 +21,7 @@ export function About() {
           <div className="w-full lg:w-1/2 relative">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
               <img 
-                src={movingTruckImg}
+                src="https://images.unsplash.com/photo-1766524790783-7915025f453a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb3ZpbmclMjB0cnVjayUyMHByb2Zlc3Npb25hbHxlbnwxfHx8fDE3NzA4MDMzNTl8MA&ixlib=rb-4.1.0&q=80&w=1080"
                 alt="Daily Movers Fumigation - Professional Moving Truck in Kilimani, Nairobi" 
                 className="w-full h-auto object-cover"
               />

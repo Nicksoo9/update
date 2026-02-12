@@ -53,7 +53,8 @@ export default function App() {
           <link rel="canonical" href="https://dailymoversfumigation.com/" />
           
           {/* Favicon */}
-          <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚚</text></svg>" />
+          <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232563eb'/><path d='M20 50 L35 35 L65 35 L80 50 L65 65 L35 65 Z' fill='white'/><rect x='30' y='45' width='10' height='10' fill='%232563eb'/><rect x='45' y='45' width='10' height='10' fill='%232563eb'/><rect x='60' y='45' width='10' height='10' fill='%232563eb'/><path d='M25 55 L25 70 L75 70 L75 55' stroke='white' stroke-width='3' fill='none'/></svg>" />
+          <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232563eb'/><path d='M20 50 L35 35 L65 35 L80 50 L65 65 L35 65 Z' fill='white'/><rect x='30' y='45' width='10' height='10' fill='%232563eb'/><rect x='45' y='45' width='10' height='10' fill='%232563eb'/><rect x='60' y='45' width='10' height='10' fill='%232563eb'/><path d='M25 55 L25 70 L75 70 L75 55' stroke='white' stroke-width='3' fill='none'/></svg>" />
           
           {/* JSON-LD Schema Markup for Local Business */}
           <script type="application/ld+json">

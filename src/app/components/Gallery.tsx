@@ -1,18 +1,16 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import fumigationImg from "figma:asset/853f1a8dcba4c60f12763afb4d9d8dae81d59dc9.png";
-import movingBoxesImg from "figma:asset/7046be4766345f027602f9c13a6f72b0e7f2ba0c.png";
 
 export function Gallery() {
   const galleryItems = [
     {
-      image: fumigationImg,
+      image: "https://images.unsplash.com/photo-1643494847699-149c403ac576?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwZXN0JTIwY29udHJvbCUyMGZ1bWlnYXRpb24lMjBiZWRyb29tfGVufDF8fHx8MTc3MDg3NTM3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       title: "Professional Fumigation Services in Nairobi",
       description: "Comprehensive residential pest control and fumigation for bedbugs, cockroaches, and rodents in Kilimani homes",
       alt: "Bedroom fumigation service - Daily Movers Fumigation Nairobi"
     },
     {
-      image: movingBoxesImg,
+      image: "https://images.unsplash.com/photo-1700165644892-3dd6b67b25bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb3ZpbmclMjBib3hlcyUyMHBhY2tpbmclMjBjYXJkYm9hcmR8ZW58MXx8fHwxNzcwODc1Mzc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       title: "Expert House Moving & Packing Services",
       description: "Safe handling and professional packing of household items, furniture, and valuables for residential moves in Nairobi",
       alt: "Professional house moving and packing service - Kilimani Nairobi"
